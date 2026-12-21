@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Welcome
-        run: echo "Pull Request detected!"
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Check changes
-        run: echo "Running Pull Request checks..."
+      - name: List repository files
+        run: ls -la
 
-      - name: Complete
-        run: echo "All checks passed!"
+      - name: Read README
+        run: cat README.md
