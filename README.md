@@ -3,3 +3,11 @@
 ## Pull Request Practice
 
 I am learning GitHub Actions and Pull Requests.
+
+## Second Pull Request
+
+This is my second practice change.
+
+### Additional Update
+
+I have updated my existing Pull Request.
