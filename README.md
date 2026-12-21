@@ -19,3 +19,7 @@ I am testing GitHub Actions with Pull Requests.
 ### Second Automated Check
 
 GitHub Actions runs again when I update my Pull Request.
+
+## Checkout Action Practice
+
+GitHub Actions can access my repository files using actions/checkout.
