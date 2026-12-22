@@ -4,7 +4,7 @@ function add(a, b) {
 
 const result = add(5, 3);
 
-if (result === 10) {
+if (result === 8) {
   console.log("Test passed!");
 } else {
   throw new Error("Test failed!");
