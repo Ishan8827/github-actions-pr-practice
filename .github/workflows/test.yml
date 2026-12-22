@@ -23,5 +23,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Generate package lock
+        run: npm install --package-lock-only
+        
       - name: Run JavaScript tests
         run: npm test
