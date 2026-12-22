@@ -1,0 +1,9 @@
+
+{
+  "name": "github-actions-pr-practice",
+  "version": "1.0.0",
+  "description": "Learning npm tests with GitHub Actions",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
