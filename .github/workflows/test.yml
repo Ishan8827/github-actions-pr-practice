@@ -20,5 +20,8 @@ jobs:
         with:
           node-version: 24
 
-      - name: Run JavaScript test
-        run: node test.js
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run JavaScript tests
+        run: npm test
