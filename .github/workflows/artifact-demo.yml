@@ -1,0 +1,21 @@
+name: GitHub Artifacts Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  artifact-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Create report
+        run: |
+          echo "GitHub Actions Artifact Practice" > report.txt
+          echo "All tests passed!" >> report.txt
+          echo "Build completed successfully!" >> report.txt
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: my-test-report
+          path: report.txt
